@@ -448,5 +448,10 @@
     "id": "cmd-007",
     "date": "2026-11-29",
     "title": "Roll Back Deployment to Previous Revision"
+  },
+  {
+    "id": "cmd-010",
+    "date": "2026-11-30",
+    "title": "Forward Local Port to Kubernetes Service"
   }
 ]
