@@ -483,5 +483,10 @@
     "id": "cmd-008",
     "date": "2026-12-06",
     "title": "Retrieve Previous Container Logs Before Crash"
+  },
+  {
+    "id": "cmd-004",
+    "date": "2026-12-07",
+    "title": "Explore API Resource Schema Fields"
   }
 ]
