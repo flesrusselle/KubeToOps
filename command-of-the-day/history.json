@@ -513,5 +513,10 @@
     "id": "cmd-005",
     "date": "2026-12-12",
     "title": "Generate Clean Manifest via Client Dry-Run"
+  },
+  {
+    "id": "cmd-009",
+    "date": "2026-12-13",
+    "title": "Inspect Pod and Node Resource Utilization"
   }
 ]
