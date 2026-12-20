@@ -548,5 +548,10 @@
     "id": "cmd-010",
     "date": "2026-12-19",
     "title": "Forward Local Port to Kubernetes Service"
+  },
+  {
+    "id": "cmd-009",
+    "date": "2026-12-20",
+    "title": "Inspect Pod and Node Resource Utilization"
   }
 ]
