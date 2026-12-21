@@ -553,5 +553,10 @@
     "id": "cmd-009",
     "date": "2026-12-20",
     "title": "Inspect Pod and Node Resource Utilization"
+  },
+  {
+    "id": "cmd-006",
+    "date": "2026-12-21",
+    "title": "Trigger Graceful Rolling Restart of Deployment"
   }
 ]
