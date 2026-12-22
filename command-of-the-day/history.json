@@ -558,5 +558,10 @@
     "id": "cmd-006",
     "date": "2026-12-21",
     "title": "Trigger Graceful Rolling Restart of Deployment"
+  },
+  {
+    "id": "cmd-010",
+    "date": "2026-12-22",
+    "title": "Forward Local Port to Kubernetes Service"
   }
 ]
