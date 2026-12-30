@@ -598,5 +598,10 @@
     "id": "cmd-003",
     "date": "2026-12-29",
     "title": "Sort Cluster Events by Last Timestamp"
+  },
+  {
+    "id": "cmd-010",
+    "date": "2026-12-30",
+    "title": "Forward Local Port to Kubernetes Service"
   }
 ]
